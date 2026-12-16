@@ -1,5 +1,7 @@
 # Meilisearch CLI
 
+⚠️ Replaced by https://github.com/meilisearch/cli ⚠️
+
 The official Meilisearch CLI — a single Rust binary that covers everything from day-to-day instance management to advanced data operations, with an interactive TUI mode for search, chat, and settings.
 
 <table>
